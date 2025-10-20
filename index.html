@@ -1,75 +1,241 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Portfolio — SHRUTI SUNIL JOSHI</title>
   <meta name="description" content="Portfolio brochure to showcase projects with Google Drive links" />
   <style>
-    :root{--accent:#0b76ef;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
-    *{box-sizing:border-box}
-    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#0f172a}
-    header{background:linear-gradient(90deg, rgba(11,118,239,0.08), rgba(11,118,239,0.03));padding:28px 20px;border-bottom:1px solid rgba(15,23,42,0.03)}
-    .container{max-width:1100px;margin:0 auto;padding:24px}
-    .brand{display:flex;gap:16px;align-items:center}
-    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#3aa0ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
-    h1{margin:0;font-size:20px}
-    p.lead{margin:6px 0 0;color:var(--muted)}
+    :root {
+      --accent: #0b76ef;
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --muted: #6b7280
+    }
 
-    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:18px 0}
-    .hero .left{min-width:260px;flex:1}
-    .hero .actions{display:flex;gap:10px;align-items:center}
-    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
-    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,118,239,0.18)}
+    * {
+      box-sizing: border-box
+    }
 
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:22px}
-    .card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(12,18,35,0.06);display:flex;flex-direction:column;gap:10px}
-    .thumb{height:160px;border-radius:8px;background:#eef2f7;display:flex;align-items:center;justify-content:center;overflow:hidden}
-    .thumb img{width:100%;height:100%;object-fit:cover}
-    .meta{display:flex;align-items:center;justify-content:space-between}
-    .proj-title{font-weight:700;margin:0;font-size:15px}
-    .proj-desc{margin:0;color:var(--muted);font-size:13px}
-    .proj-links{display:flex;gap:8px}
-    .link{font-size:13px;padding:8px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(15,23,42,0.04)}
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: var(--bg);
+      color: #0f172a
+    }
 
-    footer{padding:30px 0;color:var(--muted)}
+    header {
+      background: linear-gradient(90deg, rgba(11, 118, 239, 0.08), rgba(11, 118, 239, 0.03));
+      padding: 28px 20px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.03)
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px
+    }
+
+    .brand {
+      display: flex;
+      gap: 16px;
+      align-items: center
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #3aa0ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px
+    }
+
+    p.lead {
+      margin: 6px 0 0;
+      color: var(--muted)
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0
+    }
+
+    .hero .left {
+      min-width: 260px;
+      flex: 1
+    }
+
+    .hero .actions {
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600
+    }
+
+    .btn.ghost {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid rgba(11, 118, 239, 0.18)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 22px
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 6px 18px rgba(12, 18, 35, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .thumb {
+      height: 160px;
+      border-radius: 8px;
+      background: #eef2f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .proj-title {
+      font-weight: 700;
+      margin: 0;
+      font-size: 15px
+    }
+
+    .proj-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    .proj-links {
+      display: flex;
+      gap: 8px
+    }
+
+    .link {
+      font-size: 13px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 1px solid rgba(15, 23, 42, 0.04)
+    }
+
+    footer {
+      padding: 30px 0;
+      color: var(--muted)
+    }
 
     /* modal */
-    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.5);z-index:40}
-    .modal.open{display:flex}
-    .modal-content{width:92%;max-width:900px;background:white;border-radius:10px;padding:12px;min-height:60vh}
-    .modal-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .modal {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(2, 6, 23, 0.5);
+      z-index: 40
+    }
+
+    .modal.open {
+      display: flex
+    }
+
+    .modal-content {
+      width: 92%;
+      max-width: 900px;
+      background: white;
+      border-radius: 10px;
+      padding: 12px;
+      min-height: 60vh
+    }
+
+    .modal-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px
+    }
 
     /* responsive */
-    @media (max-width:600px){.thumb{height:140px}.hero{gap:12px}}
+    @media (max-width:600px) {
+      .thumb {
+        height: 140px
+      }
+
+      .hero {
+        gap: 12px
+      }
+    }
 
     /* Tiny helper styles for instructions area */
-    .notes{font-size:13px;color:var(--muted);background:transparent;padding:10px;border-left:3px solid rgba(11,118,239,0.12)}
+    .notes {
+      font-size: 13px;
+      color: var(--muted);
+      background: transparent;
+      padding: 10px;
+      border-left: 3px solid rgba(11, 118, 239, 0.12)
+    }
   </style>
 </head>
-<body>
-  <!--
-    INSTRUCTIONS (edit this file in any text editor):
-    1. For each project below, edit the <article class="card" data-link="..."> element.
-       - Set data-link to your Google Drive **shareable** link (make sure permission is "Anyone with the link can view").
-       - Replace the image src in <img> with a thumbnail URL (you can use a small preview image uploaded to Drive or any image host).
-       - Update the title and description.
-    2. To add a downloadable brochure: add a button with href set to your Drive file's share link (again, "Anyone with the link" setting).
-    3. Save as index.html and open in the browser. Links will open in a new tab.
 
-    QUICK NOTE ABOUT GOOGLE DRIVE LINKS:
-    - A typical share link looks like: https://drive.google.com/file/d/FILE_ID/view?usp=sharing
-    - For direct embedding of images hosted on Drive you can use the Google Drive direct link pattern:
-      https://drive.google.com/uc?export=view&id=FILE_ID
-    - If you prefer thumbnails from another host (Imgur, Cloudinary, your server), that's fine too.
-  -->
+<body>
 
   <header>
     <div class="container">
       <div class="brand">
-        <div class="logo">Y</div>
+        <!-- Logo with image -->
+        <div class="logo"
+          style="background: linear-gradient(135deg,var(--accent),#3aa0ff); display:flex; align-items:center; justify-content:center; overflow:hidden;">
+          <img src="assets/ssj.jpg" alt="Logo" style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+        </div>
         <div>
           <h1>SHRUTI SUNIL JOSHI — Portfolio</h1>
+          <!-- Optional tagline -->
           <!-- <p class="lead">Select projects below to open the work in Google Drive. Use this single-file page for sharing with clients.</p> -->
         </div>
       </div>
@@ -79,11 +245,15 @@
   <main class="container">
     <section class="hero">
       <div class="left">
-        <h2 style="margin:0 0 6px">Hello — I'm SHRUTI SUNIL JOSHI</h2>
-        <p class="lead">Designer | Editor | Media Researcher — I design editorial layouts, brochures, and publications. Below are a few selected works (links to Google Drive).</p>
+        <h2 style="margin:0 0 6px">SHRUTI SUNIL JOSHI</h2>
+        <p class="lead">Media Researcher - Academician |Visual Designer | — I integrate research-driven insights with
+          creative design thinking to produce visually compelling layouts. Below are a few selected works.</p>
         <div style="margin-top:12px" class="actions">
           <!-- Replace the href with your brochure share link -->
-          <a class="btn" id="downloadBrochure" href="#" target="_blank">Download Brochure (PDF)</a>
+          <a class="btn" id="downloadBrochure"
+            href="https://drive.google.com/file/d/15t_FU6PXvMLzOHaqStN3p9Rwmc0zGJdI/preview" target="_blank">
+            View Resume (PDF)
+          </a>
           <a class="btn ghost" href="#contact">Contact</a>
         </div>
       </div>
@@ -94,13 +264,15 @@
       <div class="grid" id="projects">
 
         <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
+        <article class="card"
+          data-link="https://drive.google.com/drive/folders/1AEXKLmJtBazvv0H9wtGh2UMJuqrXOPYY?usp=sharing">
+          <div class="thumb"><img alt="Project thumbnail" src="assets/1.png"></div>
           <div>
             <div class="meta">
               <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
+                <h3 class="proj-title">Editorial & Layout Design</h3>
+                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign,
+                  Illustrator, etc.).</p>
               </div>
               <div class="proj-links">
                 <a class="link" href="#" onclick="openProject(event,this)">Open</a>
@@ -111,13 +283,15 @@
         </article>
 
         <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
+        <article class="card"
+          data-link="https://drive.google.com/drive/folders/1rANSBrY5xbY2ahli6DbvPPjHlcvqLN86?usp=sharing">
+          <div class="thumb"><img alt="Project thumbnail" src="assets/2.png"></div>
           <div>
             <div class="meta">
               <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
+                <h3 class="proj-title">Print Advertisements</h3>
+                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign,
+                  Illustrator, etc.).</p>
               </div>
               <div class="proj-links">
                 <a class="link" href="#" onclick="openProject(event,this)">Open</a>
@@ -128,13 +302,15 @@
         </article>
 
         <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
+        <article class="card"
+          data-link="https://drive.google.com/drive/folders/1F5BIDfZECgcC4UVRMNHmU4IWdBPYm4eu?usp=sharing">
+          <div class="thumb"><img alt="Project thumbnail" src="assets/3.png"></div>
           <div>
             <div class="meta">
               <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
+                <h3 class="proj-title">Social Media Posts</h3>
+                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign,
+                  Illustrator, etc.).</p>
               </div>
               <div class="proj-links">
                 <a class="link" href="#" onclick="openProject(event,this)">Open</a>
@@ -145,13 +321,15 @@
         </article>
 
         <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
+        <article class="card"
+          data-link="https://drive.google.com/drive/folders/1XdqBmdU8cHl141q3akiu54nb3RAIdb2T?usp=sharing">
+          <div class="thumb"><img alt="Project thumbnail" src="assets/4.png"></div>
           <div>
             <div class="meta">
               <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
+                <h3 class="proj-title">Creative Experiments</h3>
+                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign,
+                  Illustrator, etc.).</p>
               </div>
               <div class="proj-links">
                 <a class="link" href="#" onclick="openProject(event,this)">Open</a>
@@ -160,41 +338,6 @@
             </div>
           </div>
         </article>
-
-        <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
-          <div>
-            <div class="meta">
-              <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
-              </div>
-              <div class="proj-links">
-                <a class="link" href="#" onclick="openProject(event,this)">Open</a>
-                <a class="link" href="#" onclick="copyLink(event,this)" title="Copy shareable link">Copy Link</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Example project card --- copy/paste to add more. Update data-link, title, description, and thumbnail -->
-        <article class="card" data-link="https://drive.google.com/file/d/FILE_ID/view?usp=sharing">
-          <div class="thumb"><img alt="Project thumbnail" src="https://via.placeholder.com/800x600.png?text=Project+Thumbnail"></div>
-          <div>
-            <div class="meta">
-              <div>
-                <h3 class="proj-title">Project Title — Editorial Brochure</h3>
-                <p class="proj-desc">Short description of the project, the role you played and tools used (InDesign, Illustrator, etc.).</p>
-              </div>
-              <div class="proj-links">
-                <a class="link" href="#" onclick="openProject(event,this)">Open</a>
-                <a class="link" href="#" onclick="copyLink(event,this)" title="Copy shareable link">Copy Link</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
         <!-- Duplicate this block for additional projects and set the data-link attribute to the Drive share URL -->
 
       </div>
@@ -204,9 +347,9 @@
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
         <div>
           <strong>SHRUTI SUNIL JOSHI</strong>
-          <div class="notes">Email: <a href="mailto:shruti.joshiwork@gmail.com">shruti.joshiwork@gmail.com</a> • Phone: +91 9XXXXXXXXX</div>
+          <div class="notes">Email: <a href="mailto:shruti.joshiwork@gmail.com">shruti.joshiwork@gmail.com</a> </div>
         </div>
-        <div class="notes">Made with care — ❤️ (OS)</div>
+        <div class="notes">Made with care — (OS)</div>
       </div>
     </footer>
   </main>
@@ -229,26 +372,26 @@
 
   <script>
     // Basic JS to handle project card actions
-    document.addEventListener('DOMContentLoaded',()=>{
+    document.addEventListener('DOMContentLoaded', () => {
       // Set brochure download placeholder: replace FILE_ID with your brochure's Drive file ID
       const brochureBtn = document.getElementById('downloadBrochure');
       // Example default (user should replace):
-      brochureBtn.href = 'https://drive.google.com/file/d/FILE_ID/view?usp=sharing';
+      brochureBtn.href = 'https://drive.google.com/file/d/15t_FU6PXvMLzOHaqStN3p9Rwmc0zGJdI/preview';
 
       // Click handler for grid open
-      document.querySelectorAll('#projects article.card').forEach(card=>{
+      document.querySelectorAll('#projects article.card').forEach(card => {
         const link = card.getAttribute('data-link');
         // If you want to show a small overlay or different behaviour, customize here
       });
     });
 
-    function openProject(e, el){
+    function openProject(e, el) {
       e.preventDefault();
       // Find the closest card and its data-link
       const card = el.closest('article.card');
-      if(!card) return;
+      if (!card) return;
       const link = card.getAttribute('data-link');
-      if(!link || link === '#'){
+      if (!link || link === '#') {
         alert('Please set the data-link attribute on the project card to your Google Drive share URL.');
         return;
       }
@@ -261,10 +404,10 @@
       // Prepare an embeddable URL if possible
       // If link contains /view? it should work for preview in iframe with drive.google.com/uc?export=view&id=FILE_ID
       const match = link.match(/\/d\/([a-zA-Z0-9_-]{10,})/);
-      if(match){
+      if (match) {
         const fileId = match[1];
         const embedUrl = 'https://drive.google.com/file/d/' + fileId + '/preview';
-        modalBody.innerHTML = '<iframe src="'+embedUrl+'" style="width:100%;height:100%;border:0;border-radius:8px"></iframe>';
+        modalBody.innerHTML = '<iframe src="' + embedUrl + '" style="width:100%;height:100%;border:0;border-radius:8px"></iframe>';
         openInNew.href = 'https://drive.google.com/file/d/' + fileId + '/view?usp=sharing';
         modal.classList.add('open');
       } else {
@@ -273,7 +416,7 @@
       }
     }
 
-    function closeModal(){
+    function closeModal() {
       const modal = document.getElementById('modal');
       const modalBody = document.getElementById('modalBody');
       modal.classList.remove('open');
@@ -281,21 +424,22 @@
     }
 
     // copy link to clipboard
-    function copyLink(e, el){
+    function copyLink(e, el) {
       e.preventDefault();
       const card = el.closest('article.card');
-      if(!card) return;
+      if (!card) return;
       const link = card.getAttribute('data-link');
-      if(!link){ alert('No link found on this project card.'); return; }
-      navigator.clipboard?.writeText(link).then(()=>{
+      if (!link) { alert('No link found on this project card.'); return; }
+      navigator.clipboard?.writeText(link).then(() => {
         const orig = el.innerText;
         el.innerText = 'Copied ✓';
-        setTimeout(()=> el.innerText = orig, 1400);
-      }).catch(()=>{ alert('Copy failed — open the project and copy the URL from the address bar.'); });
+        setTimeout(() => el.innerText = orig, 1400);
+      }).catch(() => { alert('Copy failed — open the project and copy the URL from the address bar.'); });
     }
 
     // close modal on ESC
-    document.addEventListener('keydown', e=>{ if(e.key === 'Escape') closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
   </script>
 </body>
+
 </html>
